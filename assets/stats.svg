@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1060" height="232" viewBox="0 0 1060 232" role="img" aria-label="GitHub stats">
   <style>text{font-family:'Segoe UI','PingFang SC','Microsoft YaHei','Helvetica Neue',Arial,sans-serif;}</style>
-  <text x="132" y="86" font-size="44" font-weight="700" fill="#7f5ade" text-anchor="middle">90</text>
+  <text x="132" y="86" font-size="44" font-weight="700" fill="#7f5ade" text-anchor="middle">92</text>
   <text x="132" y="112" font-size="13" font-weight="600" fill="#6b7280" text-anchor="middle">Stars</text>
   <text x="132" y="132" font-size="11" fill="#9aa4b2" text-anchor="middle">收下的星星</text>
   <text x="398" y="86" font-size="44" font-weight="700" fill="#7f5ade" text-anchor="middle">5</text>
@@ -17,18 +17,18 @@
   <rect x="795" y="46" width="1" height="96" fill="#eeecf6"/>
   <text x="34" y="158.0" font-size="12" font-weight="600" fill="#6b7280">语言构成</text>
   <rect x="34" y="168" width="992" height="12.0" rx="6" fill="#eeecf6"/>
-  <rect x="34.0" y="168" width="966.2" height="12.0" rx="6" fill="#7F52FF"/>
-  <rect x="1000.2" y="168" width="12.6" height="12.0" rx="6" fill="#3776AB"/>
-  <rect x="1012.8" y="168" width="7.5" height="12.0" rx="6" fill="#F7DF1E"/>
-  <rect x="1020.3" y="168" width="4.5" height="12.0" rx="6" fill="#FB7299"/>
-  <rect x="1024.7" y="168" width="2.0" height="12.0" rx="6" fill="#00A1D6"/>
-  <rect x="1025.4" y="168" width="2.0" height="12.0" rx="6" fill="#8B7BD8"/>
+  <rect x="34.0" y="168" width="967.3" height="12.0" rx="6" fill="#7F52FF"/>
+  <rect x="1001.3" y="168" width="12.1" height="12.0" rx="6" fill="#3776AB"/>
+  <rect x="1013.4" y="168" width="7.1" height="12.0" rx="6" fill="#F7DF1E"/>
+  <rect x="1020.5" y="168" width="4.3" height="12.0" rx="6" fill="#FB7299"/>
+  <rect x="1024.8" y="168" width="2.0" height="12.0" rx="6" fill="#00A1D6"/>
+  <rect x="1025.5" y="168" width="2.0" height="12.0" rx="6" fill="#8B7BD8"/>
   <circle cx="38" cy="204" r="4" fill="#7F52FF"/>
-  <text x="48" y="208" font-size="11.5" fill="#6b7280">Kotlin 97.4%</text>
+  <text x="48" y="208" font-size="11.5" fill="#6b7280">Kotlin 97.5%</text>
   <circle cx="142" cy="204" r="4" fill="#3776AB"/>
-  <text x="152" y="208" font-size="11.5" fill="#6b7280">JavaScript 1.3%</text>
+  <text x="152" y="208" font-size="11.5" fill="#6b7280">JavaScript 1.2%</text>
   <circle cx="267" cy="204" r="4" fill="#F7DF1E"/>
-  <text x="277" y="208" font-size="11.5" fill="#6b7280">HTML 0.8%</text>
+  <text x="277" y="208" font-size="11.5" fill="#6b7280">HTML 0.7%</text>
   <circle cx="350" cy="204" r="4" fill="#FB7299"/>
   <text x="360" y="208" font-size="11.5" fill="#6b7280">Python 0.4%</text>
   <circle cx="447" cy="204" r="4" fill="#00A1D6"/>
